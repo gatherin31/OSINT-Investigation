@@ -135,6 +135,3 @@ This OSINT investigation helped me understand how publicly available information
 By exploring image metadata, archived websites, reverse image searches, and document analysis, I gained practical exposure to different OSINT techniques.
 
 It was a valuable learning experience that improved my understanding of digital footprints and the importance of information gathering in cybersecurity.
-**Internship:** Ethical Hacking  
-**Task ID:** task5  
-**Task Name:** OSINT Investigation
